@@ -12,5 +12,6 @@ $(TARGET): $(OBJECTS)
 %.o: %.c header.h
 	$(CC) $(CFLAGS) -c $< -o $@
 
+.PHONY: clean
 clean:
 	rm -f $(OBJECTS) $(TARGET)
